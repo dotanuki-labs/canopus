@@ -29,7 +29,7 @@ jobs:
         uses: crate-ci/committed@02af07ed1d11ad69a96ab75f08c9831a4e2c00da # v1.1.12
 
       - name: Lint Markdown files
-        uses: rvben/rumdl@78baf2eacf51b8080050a7c3d14764846911b388 # v0.3.7
+        uses: rvben/rumdl@cf01e14c3191e771caaaf2e3d79e2f3cc556453d # v0.3.8
 
       - name: Check MIT license on source files
         run:
